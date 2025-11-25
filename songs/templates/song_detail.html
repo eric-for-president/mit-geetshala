@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ song.title }} Details</title>
+</head>
+<body>
+    <h1>Song Detail</h1>
+    
+    <div style="border: 1px solid #ccc; padding: 20px;">
+        <h2>Title: {{ song.title }}</h2>
+        <h3>Artist: {{ song.artist }}</h3>
+        <p>Song ID: {{ song_id }}</p>
+        
+        <small>Context Name: {{ name }}</small>
+    </div>
+
+    <br>
+    <a href="/songs/">Back to Song List</a>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Song List</title>
+</head>
+<body>
+    <h1>My Playlist</h1>
+    
+    <ul>
+        {% for song in songs %}
+            <li>
+                <strong>{{ song.title }}</strong> by {{ song.artist }}
+                (<a href="/songs/{{ song.id }}/">View Details</a>)
+            </li>
+        {% empty %}
+            <li>No songs available.</li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>
